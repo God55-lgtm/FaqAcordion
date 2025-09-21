@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+
+    <title>Frontend Mentor | FAQ accordion</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body>
+      <div class="bg-container">
+        <img src="./assets/images/background-pattern-desktop.svg" alt="" />
+      </div>
+
+      <div class="contianer-quest">
+        <div class="FAqs">
+          <img src="./assets/images/icon-star.svg" alt="" />
+          <h1>FAQs</h1>
+        </div>
+        <ul>
+          <li class="question1">
+            <div class="question-content" id="content1">
+              <h3>What is Frontend Mentor, and how will it help me?</h3>
+              <p class="p1">
+                Frontend Mentor offers realistic coding challenges to help
+                developers improve their frontend coding skills with projects in
+                HTML, CSS, and JavaScript. It's suitable for all levels and
+                ideal for portfolio building.
+              </p>
+            </div>
+            <button class="minusButton" onclick="toggleAnswer(1)">
+              <img
+                src="./assets/images/icon-minus.svg"
+                alt=""
+                width="30"
+                height="30"
+              />
+            </button>
+          </li>
+
+          <li class="question2">
+            <div class="question-content2" id="content2">
+              <h3>Is Frontend Mentor free?</h3>
+            </div>
+
+            <button class="maxButton" onclick="toggleAnswer(2)">
+              <img
+                src="./assets/images/icon-plus.svg"
+                alt=""
+                width="35px"
+                height="20px"
+              />
+            </button>
+          </li>
+
+          <li class="question3">
+            <div class="question-content3" id="content3">
+              <h3>Can I use Frontend Mentor projects in my portfolio?</h3>
+            </div>
+            <button class="maxButton" onclick="toggleAnswer(3)">
+              <img
+                src="./assets/images/icon-plus.svg"
+                alt=""
+                width="35px"
+                height="20px"
+              />
+            </button>
+          </li>
+
+          <li class="question4">
+            <div class="question-content4" id="content4">
+              <h3>
+                How can I get help if I'm stuck on a Frontend Mentor challenge?
+              </h3>
+            </div>
+            <button class="maxButton" onclick="toggleAnswer(4)">
+              <img
+                src="./assets/images/icon-plus.svg"
+                alt=""
+                width="35px"
+                height="20px"
+              />
+            </button>
+          </li>
+        </ul>
+      </div>
+
+
+    <!-- <script src="./index.js"></script> -->
+    <script src="index.js"></script>
+   
+  </body>
+</html>

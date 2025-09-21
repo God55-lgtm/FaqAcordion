@@ -1,0 +1,141 @@
+@font-face {
+  font-family: "WorkSans";
+  src: url(./assets/fonts/WorkSans-Italic-VariableFont_wght.ttf);
+}
+
+@font-face {
+  font-family: "WorkSans2";
+  src: url(./assets/fonts/WorkSans-VariableFont_wght.ttf);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "WorkSans2";
+}
+body {
+  background-color: hsl(275, 100%, 97%);
+  margin: 0;
+  padding: 0;
+}
+.bg-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 320px;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.bg-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+p {
+  font-size: 16px;
+}
+.FAqs {
+  font-size: 2rem; /* Cambia de 50px a rem para mejor escalabilidad */
+  font-weight: bold;
+  display: flex;
+  justify-content: start;
+  align-items: center; /* Añade esto para alinear verticalmente */
+  gap: 1.5rem; /* Reduce el gap para móviles */
+  margin-bottom: 1rem;
+}
+
+.contianer-quest {
+  position: relative; /* Cambiado de absolute a relative */
+  width: 90%;
+  max-width: 600px;
+  margin: 130px auto 50px; /* Margen superior para separar de la imagen de fondo */
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  box-sizing: border-box;
+  background: white;
+  z-index: 1; /* Asegura que esté por encima de la imagen de fondo */
+}
+
+ul {
+  list-style: none;
+}
+
+.contianer-quest ul li h3 {
+  color: hsl(292, 42%, 14%);
+  font-weight: 600;
+}
+
+.contianer-quest ul li p {
+  color: hsl(0, 3%, 62%);
+}
+
+ul li {
+  padding: 8px;
+}
+
+.contianer-quest ul li {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 15px 0; /* Reduce el padding para móviles */
+  border-bottom: 1px solid hsl(275, 100%, 97%); /* Añade borde inferior */
+}
+
+.contianer-quest ul li:last-child {
+  border-bottom: none;
+}
+.question-content {
+  flex: 1;
+  padding-right: 15px;
+}
+
+.minusButton,
+.maxButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-left: auto;
+  padding: 0;
+  min-width: 30px;
+}
+
+@media (max-width: 375px) {
+  .contianer-quest {
+    top: 110px; /* Ajusta para móviles */
+    padding: 20px; /* Reduce más el padding */
+    width: 88%; /* Ajusta el ancho */
+  }
+
+  .FAqs {
+    font-size: 1.8rem; /* Reduce el tamaño de fuente */
+    gap: 1rem; /* Reduce el espacio entre icono y texto */
+  }
+
+  .contianer-quest ul li h3 {
+    font-size: 0.9rem; /* Reduce ligeramente el tamaño de fuente */
+  }
+}
+
+@media (min-width: 1440px) {
+  .bg-container {
+    height: 350px; /* Aumenta la altura de la imagen de fondo */
+  }
+
+  .contianer-quest {
+    top: 160px; /* Ajusta la posición para escritorio */
+  }
+}
+
+/* Estilos para tablets y pantallas medianas */
+@media (min-width: 376px) and (max-width: 1439px) {
+  .contianer-quest {
+    width: 85%; /* Ajusta el ancho */
+    max-width: 600px; /* Mantiene el máximo */
+  }
+}
